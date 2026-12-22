@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+n8n_data/
+*.sqlite
+*.sqlite3
+*.log
+*.pdf
+*.json
+desktop.ini
